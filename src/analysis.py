@@ -11,7 +11,7 @@ def analyze_and_plot(csv_path: str = "data/agent_decisions.csv", results_dir: st
         avg_total_payoff=("total_payoff", "mean"),
         cumulative_payoff=("total_payoff", "sum"),
         collision_rate_pct=("collision", lambda x: x.mean() * 100.0),
-        avg_queue_wait=("avg_wait_time", "mean"),
+        avg_queue_wait=("avg_queue_length", "mean"),
     ).reset_index()
 
     print("\n=== Simulation Performance Summary ===")
@@ -26,7 +26,7 @@ def analyze_and_plot(csv_path: str = "data/agent_decisions.csv", results_dir: st
     axes[0].set_ylabel("Collision Percentage (%)")
     axes[0].tick_params(axis="x", rotation=20)
 
-    axes[1].bar(summary["scenario"], summary["avg_queue_wait"], color=colors)
+    axes[1].bar(summary["scenario"], summary["avg_queue_length"], color=colors)
     axes[1].set_title("Average Intersection Queue Length (Wait Time)")
     axes[1].set_ylabel("Avg Vehicles Waiting")
     axes[1].tick_params(axis="x", rotation=20)

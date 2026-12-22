@@ -53,7 +53,7 @@ def run_all_simulations(payoff_model, msne_result: dict, rounds: int = 500, outp
                 "ns_belief_ew_go": round(float(ns_belief_go), 4),
                 "ew_belief_ns_go": round(float(ew_belief_go), 4),
                 "collision": step_info["collision"],
-                "avg_wait_time": step_info["avg_wait_time"],
+                "avg_queue_length": step_info["avg_queue_length"],
             })
 
     df = pd.DataFrame(records)
