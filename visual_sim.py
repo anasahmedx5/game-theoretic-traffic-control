@@ -203,7 +203,7 @@ def create_agents(mode_idx: int, model: TrafficPayoffModel, msne: dict):
     elif mode_idx == 2:
         return "2: Random Baseline", RandomAgent("NS", actions, seed=10), RandomAgent("EW", actions, seed=20)
     elif mode_idx == 3:
-        return "3: Static Mixed Nash (MSNE)", NashEquilibriumAgent("NS", actions, msne["sigma1"]), NashEquilibriumAgent("EW", actions, msne["sigma2"])
+        return "3: Static Mixed Nash (MSNE)", NashEquilibriumAgent("NS", actions, msne["sigma1"], seed=30), NashEquilibriumAgent("EW", actions, msne["sigma2"], seed=40)
     else:
         return "4: Adaptive Belief + Best Response", AdaptiveBeliefAgent("NS", actions, u1, True), AdaptiveBeliefAgent("EW", actions, u2, False)
 

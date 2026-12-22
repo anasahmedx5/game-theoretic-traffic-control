@@ -56,5 +56,5 @@ class TrafficIntersectionEnv:
             "ns_payoff": ns_payoff,
             "ew_payoff": ew_payoff,
             "collision": collision,
-            "avg_wait_time": (self.ns_queue + self.ew_queue) / 2.0,
+            "avg_queue_length": (self.ns_queue + self.ew_queue) / 2.0,
         }
