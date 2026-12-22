@@ -1,0 +1,11 @@
+﻿time_slot,period,ns_queue_length,ew_queue_length,emergency_priority
+1,Morning_Rush,18,14,0
+2,Morning_Rush,22,19,0
+3,Midday_Normal,10,9,0
+4,Midday_Normal,8,11,0
+5,Afternoon_Peak,20,21,0
+6,Evening_Rush,25,18,1
+7,Night_Low,4,3,0
+8,Night_Low,3,4,0
+9,Weekend_Mall,15,17,0
+10,School_Dismissal,19,16,0

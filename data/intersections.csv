@@ -1,0 +1,4 @@
+﻿intersection_id,name,ns_arrival_rate,ew_arrival_rate,green_reward,wait_penalty,collision_penalty,gridlock_penalty
+INT_01,Corniche_Sidi_Gaber,0.65,0.55,6,-2,-12,-5
+INT_02,Smouha_Main_Square,0.50,0.50,5,-2,-10,-4
+INT_03,Raml_Station_Junction,0.75,0.40,7,-3,-15,-6
