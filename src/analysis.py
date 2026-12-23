@@ -11,7 +11,7 @@ def analyze_and_plot(csv_path: str = "data/agent_decisions.csv", results_dir: st
         avg_total_payoff=("total_payoff", "mean"),
         cumulative_payoff=("total_payoff", "sum"),
         collision_rate_pct=("collision", lambda x: x.mean() * 100.0),
-        avg_queue_wait=("avg_queue_length", "mean"),
+        avg_queue_length=("avg_queue_length", "mean"),
     ).reset_index()
 
     print("\n=== Simulation Performance Summary ===")

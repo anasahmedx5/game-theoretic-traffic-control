@@ -8,6 +8,8 @@ from src.equilibrium import find_pure_nash_equilibria, solve_2x2_mixed_nash
 from src.simulation import run_all_simulations
 from src.analysis import analyze_and_plot
 
+from visual_sim import run_visual_simulation
+
 
 def main():
     print("=================================================================")
@@ -67,3 +69,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    run_visual_simulation()

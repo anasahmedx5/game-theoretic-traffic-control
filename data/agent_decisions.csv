@@ -1,4 +1,4 @@
-scenario,round,ns_action,ew_action,ns_payoff,ew_payoff,total_payoff,ns_belief_ew_go,ew_belief_ns_go,collision,avg_wait_time
+scenario,round,ns_action,ew_action,ns_payoff,ew_payoff,total_payoff,ns_belief_ew_go,ew_belief_ns_go,collision,avg_queue_length
 1_Greedy_Baseline,1,Go,Go,-12.0,-12.0,-24.0,0.5,0.5,1,6.0
 1_Greedy_Baseline,2,Go,Go,-12.0,-12.0,-24.0,0.5,0.5,1,9.5
 1_Greedy_Baseline,3,Go,Go,-12.0,-12.0,-24.0,0.5,0.5,1,13.5
